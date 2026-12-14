@@ -1,0 +1,13 @@
+original/
+verification/
+*.log
+*.tmp
+*.pdb
+Verify.exe
+CorelVersiones_candidate.exe
+CorelVersiones_v1.0.exe
+CorelVersiones_Setup_1.0.0.exe
+!downloads/*.exe
+.vs/
+bin/
+obj/
