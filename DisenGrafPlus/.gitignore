@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+.local/
+AppData/
+NVIDIA/
+*.cdr
+*.sk2
+*.pdf
+*.zip
+*.exe
+DiseñGraf+_Reportes/
