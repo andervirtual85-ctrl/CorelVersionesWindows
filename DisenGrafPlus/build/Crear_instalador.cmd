@@ -1,3 +1,14 @@
-[Entrada]
-Este archivo se conserva como referencia del kit de prueba.
-Para compilar la versión local, ejecútalo desde la carpeta Kit046 con Python 3.10 de 64 bits e Inno Setup 6.
+@echo off
+setlocal
+cd /d "%~dp0"
+set "PY=%LocalAppData%\Programs\Python\Python310\python.exe"
+if not exist "%PY%" set "PY=python"
+"%PY%" -I crear.py
+if errorlevel 1 (
+ echo No se genero el instalador. Revisa el mensaje anterior.
+ pause
+ exit /b 1
+)
+echo Instalador listo en la carpeta Salida.
+pause
+
