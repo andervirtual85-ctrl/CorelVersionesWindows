@@ -1,0 +1,7 @@
+DiseñGraf+ 0.4.6 alfa - Prueba privada para Windows de 64 bits
+Basado en sK1 (GNU GPL v3).
+Modificado por Richard Llontop, bkrvirtual@gmail.com, 26/12/2026.
+
+Esta carpeta contiene código de desarrollo. No incluye documentos de clientes.
+Cierra el editor antes de instalar. Instala aparte las tipografías de tus diseños.
+Los errores generan un reporte local y permiten abrir un borrador de correo.
