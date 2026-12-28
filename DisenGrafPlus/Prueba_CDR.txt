@@ -1,0 +1,9 @@
+DiseñGraf+ 0.4.6 alfa
+
+Esta copia es para pruebas. No incluye tus documentos.
+
+Cambios de esta versión:
+- El importador CDR conserva mejor el orden y la transformación de textos repetidos.
+- Respeta el ángulo almacenado por Corel y evita aplicar dos veces una rotación.
+- Los errores se guardan en DiseñGraf+_Reportes y permiten abrir un borrador para bkrvirtual@gmail.com.
+- Doble clic y Ctrl+Shift+T siguen activando la edición directa del texto.
